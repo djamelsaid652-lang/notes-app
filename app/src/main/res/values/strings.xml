@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ملاحظاتي</string>
+    <string name="add_note">إضافة ملاحظة</string>
+    <string name="note_hint">اكتب ملاحظتك</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="empty_notes">لا توجد ملاحظات بعد</string>
+</resources>
